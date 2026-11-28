@@ -1,5 +1,5 @@
-pandas
-numpy
-matplotlib
-lifelines
+pandas==2.3.3
+numpy==2.3.5
+matplotlib==3.10.6
+lifelines==0.30.3
 jupyter
